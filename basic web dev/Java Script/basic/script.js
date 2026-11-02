@@ -1,13 +1,13 @@
-let text = document.querySelector("hi").innertext;
+function validateName() {
 
-console.log(text + "rajvardhan");
+    let name = document.getElementById("name").value;
 
-function submit(){
-    console.log("submit button clicked");
+    let pattern = /^[A-Za-z ]+$/;
 
-    const nm = document.querySelector("#fullname").value.trim;
-    const em = document.querySelector("#email").value;
-
-    console.log("fullname",nm);
-    console.log("email",em);
+    if (pattern.test(name) && name.trim() !== "") {
+        document.getElementById("result").innerHTML = "Valid Name";
+    } 
+    else {
+        document.getElementById("result").innerHTML = "Invalid Name";
+    }
 }
